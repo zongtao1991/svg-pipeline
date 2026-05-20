@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/" serif:id="search-icon" width="48" height="48">
+  <metadata>Exported from Figma</metadata>
+  <title>search</title>
+  <!-- Search magnifying glass -->
+  <g id="search-layer" data-name="search layer" style="opacity:1">
+    <circle id="lens" data-name="Lens" fill="none" stroke="#000" stroke-width="2" cx="20" cy="20" r="12"/>
+    <line id="handle" data-name="Handle" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" x1="29" y1="29" x2="40" y2="40"/>
+  </g>
+</svg>
